@@ -1,2 +1,2 @@
 nome = input("Come ti chiami?")
-print(nomeg)
+print(f"Ciao, {nome}!")
